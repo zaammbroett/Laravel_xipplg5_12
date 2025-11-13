@@ -1,0 +1,44 @@
+/* Admin CSS */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+    background-color: #f8f9fa;
+    border-right: 1px solid #dee2e6;
+}
+
+.sidebar a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    border-left: 3px solid transparent;
+}
+
+.sidebar a:hover {
+    background-color: #e9ecef;
+    border-left-color: #007bff;
+}
+
+.sidebar a.active {
+    background-color: #e7f3ff;
+    border-left-color: #007bff;
+    color: #007bff;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
